@@ -79,7 +79,7 @@ dlp-scan report summary results.json         # print summary stats
 
 **Databases:** asyncpg (PostgreSQL), aiomysql (MySQL), pymongo async (MongoDB), aiosqlite (SQLite)
 
-**Network:** dpkt (PCAP parsing), TCP reassembly, DPI protocol identification, DNS exfiltration heuristics
+**Network:** dpkt (PCAP parsing), TCP reassembly, DPI protocol identification, DNS exfiltration heuristics    
 
 **Config:** Pydantic 2.10+ models with YAML config loading (ruamel.yaml)
 
