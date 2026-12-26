@@ -24,7 +24,7 @@
 - Confidence scoring pipeline: regex match, checksum validation (Luhn, Mod-97, Mod-11), context keyword proximity, entity co-occurrence
 - Maps findings to compliance frameworks (HIPAA, PCI-DSS, GDPR, CCPA, SOX, GLBA, FERPA)
 - Reports in console (Rich tables), JSON, SARIF 2.1.0, or CSV
-
+     
 ## Quick Start
 
 ```bash
